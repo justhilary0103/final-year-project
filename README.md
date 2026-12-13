@@ -23,7 +23,6 @@ Allows users to upload `.eml` files for security analysis.
 ### 2. Email Security Analysis
 Examines relevant email characteristics, including:
 - Sender information
-- Email headers
 - Email content
 - Embedded URLs
 - Attachments
@@ -45,11 +44,12 @@ Generates an analysis report containing:
 - Sender information
 - Main suspicious indicators
 - Recommended actions
+- AI-assisted explanations
 
 ### 6. Administrative Management
 Provides administrative functions for monitoring analysis records, maintaining database records, and reviewing system activities.
 
-## Technologies
+## Technologies 
 
 | Technology | Purpose |
 |---|---|
